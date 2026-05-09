@@ -1,4 +1,6 @@
+/* this file contains styles for the benefits pattern */
 .benefits__list {
+
     display: grid;
     gap: var(--grid-gap);
     grid-template-columns: var(--grid-3);
